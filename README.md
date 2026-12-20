@@ -10,13 +10,11 @@ An end-to-end Revenue Cycle Management (RCM) analytics project built in **Power 
 
 | Executive Summary | Denials |
 |---|---|
-| ![Executive Summary](docs/screenshots/01_executive_summary.png) | ![Denials](docs/screenshots/02_denials.png) |
+| ![Executive Summary](docs/Screenshots/01_executive_summary.png) | ![Denials](docs/Screenshots/02_denials.png) |
 
 | A/R Aging | Recommendations |
 |---|---|
-| ![A/R Aging](docs/screenshots/03_ar_aging.png) | ![Recommendations](docs/screenshots/04_recommendations.png) |
-
-*(Replace these screenshots as you finish each page.)*
+| ![A/R Aging](docs/Screenshots/03_ar_aging.png) | ![Recommendations](docs/Screenshots/04_recommendations.png) |
 
 ---
 
