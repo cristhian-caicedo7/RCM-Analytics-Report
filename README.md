@@ -1,4 +1,4 @@
-# Revenue Cycle Analytics Dashboard (Power BI)
+# Revenue Cycle Analytics Report (Power BI)
 
 An end-to-end Revenue Cycle Management (RCM) analytics project built in **Power BI, DAX, Excel and Python**. It analyzes 6,000 synthetic healthcare claims to answer a practical question: **where do we lose revenue, and what should we fix first?**
 
@@ -24,7 +24,7 @@ Revenue cycle teams need to know, quickly:
 
 - How much are we billing, collecting and writing off?
 - Why are claims denied, and which payers deny the most?
-- How long does it take to get paid?
+- How long does it take to get paid?    
 - Where is money stuck in A/R, and how much is at risk of missing the timely filing deadline?
 - Which denials were preventable, and how well do appeals recover revenue?
 
@@ -131,19 +131,15 @@ DIVIDE(
 
 ## Key findings
 
-> *Fill this section in after building the pages. Use concrete numbers.*
-
-1. **[Finding 1]**, e.g. "Payer X has a denial rate of __%, vs. __% overall, driven by authorization denials in Oncology."
-2. **[Finding 2]**
-3. **[Finding 3]**
+1.  "Payer X has a denial rate of __%, vs. __% overall, driven by authorization denials in Oncology."
+2. 
+3. 
 
 ## Recommendations
 
-> *Link each recommendation to a finding.*
-
-1. **[Action]:** [what to do, who owns it, expected impact].
-2. **[Action]**
-3. **[Action]**
+1. [what to do, who owns it, expected impact].
+2. 
+3. 
 
 ---
 
