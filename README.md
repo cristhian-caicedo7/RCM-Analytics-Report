@@ -156,6 +156,8 @@ DIVIDE(
 - **Python (pandas, numpy, openpyxl):** synthetic data generator
 - **Git / GitHub:** version control and documentation
 
+For the durable project purpose, design principles, data-quality rules and lessons from prior work, see [Project Memory](docs/project_memory.md).
+
 ---
 
 ## Repository structure
