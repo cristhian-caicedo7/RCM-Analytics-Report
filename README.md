@@ -1,6 +1,6 @@
 # Revenue Cycle Analytics Report 
 
-An end-to-end Revenue Cycle Management (RCM) analytics project built in **Power BI, DAX, Excel and Python**. It analyzes 6,000 synthetic healthcare claims to answer a practical question: **where do we lose revenue, and what should we fix first?**
+An end-to-end Revenue Cycle Analytics solution using Power BI, DAX, Python and Excel, analyzing 6,000 synthetic healthcare claims across four interactive reporting pages.
 
 > **Data disclaimer:** All data in this repository is **fully synthetic**. No real patients, claims, payers' contracts or employer data are used. Payer names are labels only. Some patterns were built into the simulation on purpose (see [Data](#data)).
 
